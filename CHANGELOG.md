@@ -2,6 +2,14 @@
 
 Based on upstream main at 7d00a670bc3e6e486ad769fd721fea6dc68671ae.
 
+## Public distribution: MIT License (9 December 2026)
+
+- Added the standard MIT License for qADV source code and associated documentation.
+- Updated licensing and citation metadata, retained third-party notices, and regenerated the integrity manifest.
+- No scientific code, model checkpoints or result tables changed.
+
+## Initial supplementary snapshot
+
 - Selected scientific source, tests, small reference tables and two checkpoints.
 - Excluded manuscript drafts, rebuttal materials, internal handoff/backup records and local environments.
 - Added English installation/reproduction/method/data/validation documentation.

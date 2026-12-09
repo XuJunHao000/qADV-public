@@ -12,7 +12,7 @@ For complete manuscript reproduction, authors still need to:
 
 1. Map final figures/tables to exact methods, image indices, input hashes, seeds, budgets and analysis commands.
 2. Supply/deposit missing production inputs/outputs, or describe precisely how readers obtain them.
-3. Resolve the project license and verify software-citation metadata.
+3. Verify software-citation metadata and retain the MIT License and third-party notices when distributing this code.
 4. Identify the closed-loop method/configuration matching the manuscript; the supplied historical workflow uses GAS-BBHT.
 
 NMI [editorial policies](https://www.nature.com/natmachintell/editorial-policies) link a software checklist for code central to the paper. Its [formatting guidance](https://www.nature.com/natmachintell/submission-guidelines/aip-and-formatting) specifies ZIP or TAR archives for supplementary software. Follow the submission system's requested file designation and complete the checklist from actual methods/validation.

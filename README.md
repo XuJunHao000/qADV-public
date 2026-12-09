@@ -49,4 +49,8 @@ This snapshot does not contain a verified mapping from every figure and numerica
 
 The selected core tests and small CPU examples have been run. GPU paths, native C backends and full production experiments require the environments and inputs described in the documentation.
 
-[CITATION.cff](CITATION.cff) records software citation metadata. The upstream snapshot has no project license; [LICENSE_STATUS.md](LICENSE_STATUS.md) records this unresolved release decision. A publicly accessible repository alone does not grant an open-source license.
+[CITATION.cff](CITATION.cff) records software citation metadata.
+
+## License
+
+The qADV source code and associated documentation are released under the [MIT License](LICENSE). See [LICENSE_STATUS.md](LICENSE_STATUS.md) for the licensing scope and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for dependencies and external resources.

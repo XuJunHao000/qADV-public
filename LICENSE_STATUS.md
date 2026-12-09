@@ -1,7 +1,9 @@
 # License status
 
-The source snapshot at commit 7d00a670bc3e6e486ad769fd721fea6dc68671ae contains no project-level license. No new license has been assigned by this packaging process.
+The qADV source code and associated documentation in this public supplementary-code distribution are licensed under the MIT License. See [LICENSE](LICENSE) for the complete terms.
 
-A project license remains to be selected by the copyright holders before an open-source release can be represented as licensed for reuse. This is a status notice, not a license grant. Code, model checkpoints and external datasets may have different rights holders or terms.
+Copyright (c) 2026 Fei Meng and qADV contributors.
 
-Dependencies retain their licenses. External datasets/models must be used under their providers' terms. See THIRD_PARTY_NOTICES.md.
+The upstream snapshot at commit 7d00a670bc3e6e486ad769fd721fea6dc68671ae did not contain a project-level license. The MIT License was added to this public distribution on 9 December 2026.
+
+Third-party dependencies retain their own licenses. The project license does not replace the terms governing external datasets or models, or grant rights to third-party material. The supplied model checkpoints retain the provenance recorded in this archive; their inclusion does not establish a separate license for model weights or training data. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

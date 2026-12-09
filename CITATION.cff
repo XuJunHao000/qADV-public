@@ -3,6 +3,7 @@ message: "Please cite this software snapshot and the associated research article
 type: software
 title: "qADV: supplementary code for quantum adversarial search"
 version: "0.1.0"
+license: MIT
 date-released: "2026-12-09"
 authors:
   - family-names: "Meng"

@@ -5970,13 +5970,15 @@
   "notes": [
     "Source paths are repository-relative.",
     "No original manuscript results have been relabelled.",
-    "The upstream commit does not include supplementary packaging changes."
+    "The upstream commit does not include supplementary packaging changes.",
+    "MIT licensing was added to the public distribution on 2026-12-09; third-party terms remain separate."
   ],
   "added_files": [
     ".gitattributes",
     ".gitignore",
     "CHANGELOG.md",
     "CITATION.cff",
+    "LICENSE",
     "LICENSE_STATUS.md",
     "README.md",
     "THIRD_PARTY_NOTICES.md",
@@ -6016,5 +6018,7 @@
     ],
     "result": "Identical after excluding comments/documentation."
   },
-  "distribution_note": "Git distribution adds .gitattributes to preserve file bytes across platform checkouts and regenerates the checksum manifest."
+  "distribution_note": "Git distribution adds .gitattributes to preserve file bytes across platform checkouts and regenerates the checksum manifest.",
+  "license": "MIT",
+  "license_date": "2026-12-09"
 }
