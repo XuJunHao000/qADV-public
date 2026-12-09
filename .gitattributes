@@ -1,0 +1,2 @@
+# Preserve distributed bytes so SHA256SUMS.txt is stable across platforms.
+* -text

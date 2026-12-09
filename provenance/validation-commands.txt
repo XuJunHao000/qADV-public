@@ -1,0 +1,12 @@
+julia +1.10.10 --project=. -e 'using Pkg; Pkg.instantiate(;allow_autoprecomp=false); using qADV'
+julia +1.10.10 --project=. test/run_submission_core.jl
+julia +1.10.10 --project=. test/test_submission_pipeline.jl
+python -m unittest discover -s test -p test_release_metrics.py -v
+python examples/make_synthetic_landscapes.py --output-dir examples/data/synthetic
+julia +1.10.10 -t 2 --project=. scripts/benchmark/run_attack_benchmark.jl --landscape-dir examples/data/synthetic --output-dir ../validation/synthetic_benchmark --t-max 100 --n-seeds 3 --methods SparseRS,BBHTOnly,VanillaGrover --noise-p-eq 0
+python tools/summarize_first_hit.py --results-dir ../validation/synthetic_benchmark --output-dir examples/expected/synthetic --budgets 10,30,100 --expected-seeds 3
+python landscape_gen/ez_landscape.py --dataset uci_gray1 --pixel-count 1 --device cpu --precision fp32 --n-images 2 --output-root ../validation/uci_landscapes
+julia +1.10.10 -t 2 --project=. scripts/benchmark/run_attack_benchmark.jl --landscape-dir ../validation/uci_landscapes/UCI-Gray1-1pixel --output-dir ../validation/uci_benchmark --t-max 100 --n-seeds 3 --methods SparseRS,BBHTOnly,VanillaGrover --noise-p-eq 0
+python tools/summarize_first_hit.py --results-dir ../validation/uci_benchmark --output-dir examples/expected/uci --budgets 10,30,100 --expected-seeds 3
+python workflows/closed_loop/plot_main.py --csv reference_results/closed_loop/data_closed_loop_cifar.csv --out-png ../validation/closed_loop.png --out-pdf ../validation/closed_loop.pdf
+julia +1.10.10 --project=. test/test_benchmark_metadata.jl

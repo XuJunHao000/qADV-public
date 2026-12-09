@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.so
+*.dll
+*.dylib
+*.o
+data/cache/
+data/landscapes/
+results/
+examples/generated/
+analysis/generated/
+*.log

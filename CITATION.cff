@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this software snapshot and the associated research article when using this code."
+type: software
+title: "qADV: supplementary code for quantum adversarial search"
+version: "0.1.0"
+date-released: "2026-12-09"
+authors:
+  - family-names: "Meng"
+    given-names: "Fei"
+repository-code: "https://github.com/Meng-Fei/qADV"
+commit: "7d00a670bc3e6e486ad769fd721fea6dc68671ae"
+abstract: "Julia and Python tools for oracle-query simulations of sparse adversarial search. Curated supplementary snapshot with explicit provenance."

@@ -1,0 +1,101 @@
+{
+  "landscape_path": "landscapes/UCI-Gray1-1pixel/img0166.h5",
+  "dataset_dir": "UCI-Gray1-1pixel",
+  "image_stem": "img0166",
+  "dataset": "uci_gray1",
+  "image_index": 166,
+  "n": 7,
+  "n_position_bits": 6,
+  "n_color_bits": 1,
+  "rho": 0.0234375,
+  "threshold": 0.0,
+  "seed": 144968559773837243,
+  "M_full": 3,
+  "M_used": 3,
+  "was_subsampled": false,
+  "subsample_cap": 10000,
+  "distinct_positions": 3,
+  "distinct_colors": 1,
+  "eta_P": 1.0,
+  "eta_C": 0.3333333333333333,
+  "H_P": 1.0986122886681096,
+  "H_C": -0.0,
+  "max_concentration_position": 0.3333333333333333,
+  "max_concentration_color": 1.0,
+  "pairwise_hist_1d": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0
+  ],
+  "r_full": 3,
+  "r_50pct": 2,
+  "cc_curve": [
+    3,
+    3,
+    2,
+    1
+  ],
+  "max_cluster_size_curve": [
+    1,
+    1,
+    2,
+    3
+  ],
+  "max_cluster_diameter_curve": [
+    0,
+    0,
+    2,
+    5
+  ],
+  "max_cluster_mean_internal_curve": [
+    0.0,
+    0.0,
+    2.0,
+    3.3333333333333335
+  ],
+  "M_d_uniform_mean": [
+    0.0,
+    0.25,
+    0.8,
+    1.6,
+    2.55,
+    2.95,
+    3.0,
+    3.0
+  ],
+  "M_d_uniform_std": [
+    0.0,
+    0.4330127018922193,
+    0.6782329983125268,
+    0.7999999999999999,
+    0.58949130612758,
+    0.2179449471770336,
+    0.0,
+    0.0
+  ],
+  "M_d_localopt_mean": [
+    0.3,
+    0.3,
+    1.1,
+    2.05,
+    2.6,
+    3.0,
+    3.0,
+    3.0
+  ],
+  "M_d_localopt_std": [
+    0.4582575694955839,
+    0.4582575694955839,
+    0.7,
+    0.8645808232895291,
+    0.6633249580710802,
+    0.0,
+    0.0,
+    0.0
+  ]
+}

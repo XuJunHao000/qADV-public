@@ -1,0 +1,5 @@
+# Upstream minimum versions; optional loaders were not validated.
+-r requirements-ml.txt
+timm>=0.9.16
+robustbench>=1.1
+datasets>=2.16

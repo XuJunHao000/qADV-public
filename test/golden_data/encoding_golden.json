@@ -1,0 +1,1374 @@
+{
+  "config": [
+    {
+      "name": "x",
+      "range": [
+        0.0,
+        8.0
+      ],
+      "bits": 3
+    },
+    {
+      "name": "y",
+      "range": [
+        -4.0,
+        4.0
+      ],
+      "bits": 3
+    }
+  ],
+  "encoding_order": [
+    "x",
+    "y"
+  ],
+  "right_alignment": [
+    {
+      "bitstring": 0,
+      "params": [
+        1.0,
+        -3.0
+      ]
+    },
+    {
+      "bitstring": 1,
+      "params": [
+        2.0,
+        -3.0
+      ]
+    },
+    {
+      "bitstring": 2,
+      "params": [
+        3.0,
+        -3.0
+      ]
+    },
+    {
+      "bitstring": 3,
+      "params": [
+        4.0,
+        -3.0
+      ]
+    },
+    {
+      "bitstring": 4,
+      "params": [
+        5.0,
+        -3.0
+      ]
+    },
+    {
+      "bitstring": 5,
+      "params": [
+        6.0,
+        -3.0
+      ]
+    },
+    {
+      "bitstring": 6,
+      "params": [
+        7.0,
+        -3.0
+      ]
+    },
+    {
+      "bitstring": 7,
+      "params": [
+        8.0,
+        -3.0
+      ]
+    },
+    {
+      "bitstring": 8,
+      "params": [
+        1.0,
+        -2.0
+      ]
+    },
+    {
+      "bitstring": 9,
+      "params": [
+        2.0,
+        -2.0
+      ]
+    },
+    {
+      "bitstring": 10,
+      "params": [
+        3.0,
+        -2.0
+      ]
+    },
+    {
+      "bitstring": 11,
+      "params": [
+        4.0,
+        -2.0
+      ]
+    },
+    {
+      "bitstring": 12,
+      "params": [
+        5.0,
+        -2.0
+      ]
+    },
+    {
+      "bitstring": 13,
+      "params": [
+        6.0,
+        -2.0
+      ]
+    },
+    {
+      "bitstring": 14,
+      "params": [
+        7.0,
+        -2.0
+      ]
+    },
+    {
+      "bitstring": 15,
+      "params": [
+        8.0,
+        -2.0
+      ]
+    },
+    {
+      "bitstring": 16,
+      "params": [
+        1.0,
+        -1.0
+      ]
+    },
+    {
+      "bitstring": 17,
+      "params": [
+        2.0,
+        -1.0
+      ]
+    },
+    {
+      "bitstring": 18,
+      "params": [
+        3.0,
+        -1.0
+      ]
+    },
+    {
+      "bitstring": 19,
+      "params": [
+        4.0,
+        -1.0
+      ]
+    },
+    {
+      "bitstring": 20,
+      "params": [
+        5.0,
+        -1.0
+      ]
+    },
+    {
+      "bitstring": 21,
+      "params": [
+        6.0,
+        -1.0
+      ]
+    },
+    {
+      "bitstring": 22,
+      "params": [
+        7.0,
+        -1.0
+      ]
+    },
+    {
+      "bitstring": 23,
+      "params": [
+        8.0,
+        -1.0
+      ]
+    },
+    {
+      "bitstring": 24,
+      "params": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "bitstring": 25,
+      "params": [
+        2.0,
+        0.0
+      ]
+    },
+    {
+      "bitstring": 26,
+      "params": [
+        3.0,
+        0.0
+      ]
+    },
+    {
+      "bitstring": 27,
+      "params": [
+        4.0,
+        0.0
+      ]
+    },
+    {
+      "bitstring": 28,
+      "params": [
+        5.0,
+        0.0
+      ]
+    },
+    {
+      "bitstring": 29,
+      "params": [
+        6.0,
+        0.0
+      ]
+    },
+    {
+      "bitstring": 30,
+      "params": [
+        7.0,
+        0.0
+      ]
+    },
+    {
+      "bitstring": 31,
+      "params": [
+        8.0,
+        0.0
+      ]
+    },
+    {
+      "bitstring": 32,
+      "params": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "bitstring": 33,
+      "params": [
+        2.0,
+        1.0
+      ]
+    },
+    {
+      "bitstring": 34,
+      "params": [
+        3.0,
+        1.0
+      ]
+    },
+    {
+      "bitstring": 35,
+      "params": [
+        4.0,
+        1.0
+      ]
+    },
+    {
+      "bitstring": 36,
+      "params": [
+        5.0,
+        1.0
+      ]
+    },
+    {
+      "bitstring": 37,
+      "params": [
+        6.0,
+        1.0
+      ]
+    },
+    {
+      "bitstring": 38,
+      "params": [
+        7.0,
+        1.0
+      ]
+    },
+    {
+      "bitstring": 39,
+      "params": [
+        8.0,
+        1.0
+      ]
+    },
+    {
+      "bitstring": 40,
+      "params": [
+        1.0,
+        2.0
+      ]
+    },
+    {
+      "bitstring": 41,
+      "params": [
+        2.0,
+        2.0
+      ]
+    },
+    {
+      "bitstring": 42,
+      "params": [
+        3.0,
+        2.0
+      ]
+    },
+    {
+      "bitstring": 43,
+      "params": [
+        4.0,
+        2.0
+      ]
+    },
+    {
+      "bitstring": 44,
+      "params": [
+        5.0,
+        2.0
+      ]
+    },
+    {
+      "bitstring": 45,
+      "params": [
+        6.0,
+        2.0
+      ]
+    },
+    {
+      "bitstring": 46,
+      "params": [
+        7.0,
+        2.0
+      ]
+    },
+    {
+      "bitstring": 47,
+      "params": [
+        8.0,
+        2.0
+      ]
+    },
+    {
+      "bitstring": 48,
+      "params": [
+        1.0,
+        3.0
+      ]
+    },
+    {
+      "bitstring": 49,
+      "params": [
+        2.0,
+        3.0
+      ]
+    },
+    {
+      "bitstring": 50,
+      "params": [
+        3.0,
+        3.0
+      ]
+    },
+    {
+      "bitstring": 51,
+      "params": [
+        4.0,
+        3.0
+      ]
+    },
+    {
+      "bitstring": 52,
+      "params": [
+        5.0,
+        3.0
+      ]
+    },
+    {
+      "bitstring": 53,
+      "params": [
+        6.0,
+        3.0
+      ]
+    },
+    {
+      "bitstring": 54,
+      "params": [
+        7.0,
+        3.0
+      ]
+    },
+    {
+      "bitstring": 55,
+      "params": [
+        8.0,
+        3.0
+      ]
+    },
+    {
+      "bitstring": 56,
+      "params": [
+        1.0,
+        4.0
+      ]
+    },
+    {
+      "bitstring": 57,
+      "params": [
+        2.0,
+        4.0
+      ]
+    },
+    {
+      "bitstring": 58,
+      "params": [
+        3.0,
+        4.0
+      ]
+    },
+    {
+      "bitstring": 59,
+      "params": [
+        4.0,
+        4.0
+      ]
+    },
+    {
+      "bitstring": 60,
+      "params": [
+        5.0,
+        4.0
+      ]
+    },
+    {
+      "bitstring": 61,
+      "params": [
+        6.0,
+        4.0
+      ]
+    },
+    {
+      "bitstring": 62,
+      "params": [
+        7.0,
+        4.0
+      ]
+    },
+    {
+      "bitstring": 63,
+      "params": [
+        8.0,
+        4.0
+      ]
+    }
+  ],
+  "center_alignment": [
+    {
+      "bitstring": 0,
+      "params": [
+        0.5,
+        -3.5
+      ]
+    },
+    {
+      "bitstring": 1,
+      "params": [
+        1.5,
+        -3.5
+      ]
+    },
+    {
+      "bitstring": 2,
+      "params": [
+        2.5,
+        -3.5
+      ]
+    },
+    {
+      "bitstring": 3,
+      "params": [
+        3.5,
+        -3.5
+      ]
+    },
+    {
+      "bitstring": 4,
+      "params": [
+        4.5,
+        -3.5
+      ]
+    },
+    {
+      "bitstring": 5,
+      "params": [
+        5.5,
+        -3.5
+      ]
+    },
+    {
+      "bitstring": 6,
+      "params": [
+        6.5,
+        -3.5
+      ]
+    },
+    {
+      "bitstring": 7,
+      "params": [
+        7.5,
+        -3.5
+      ]
+    },
+    {
+      "bitstring": 8,
+      "params": [
+        0.5,
+        -2.5
+      ]
+    },
+    {
+      "bitstring": 9,
+      "params": [
+        1.5,
+        -2.5
+      ]
+    },
+    {
+      "bitstring": 10,
+      "params": [
+        2.5,
+        -2.5
+      ]
+    },
+    {
+      "bitstring": 11,
+      "params": [
+        3.5,
+        -2.5
+      ]
+    },
+    {
+      "bitstring": 12,
+      "params": [
+        4.5,
+        -2.5
+      ]
+    },
+    {
+      "bitstring": 13,
+      "params": [
+        5.5,
+        -2.5
+      ]
+    },
+    {
+      "bitstring": 14,
+      "params": [
+        6.5,
+        -2.5
+      ]
+    },
+    {
+      "bitstring": 15,
+      "params": [
+        7.5,
+        -2.5
+      ]
+    },
+    {
+      "bitstring": 16,
+      "params": [
+        0.5,
+        -1.5
+      ]
+    },
+    {
+      "bitstring": 17,
+      "params": [
+        1.5,
+        -1.5
+      ]
+    },
+    {
+      "bitstring": 18,
+      "params": [
+        2.5,
+        -1.5
+      ]
+    },
+    {
+      "bitstring": 19,
+      "params": [
+        3.5,
+        -1.5
+      ]
+    },
+    {
+      "bitstring": 20,
+      "params": [
+        4.5,
+        -1.5
+      ]
+    },
+    {
+      "bitstring": 21,
+      "params": [
+        5.5,
+        -1.5
+      ]
+    },
+    {
+      "bitstring": 22,
+      "params": [
+        6.5,
+        -1.5
+      ]
+    },
+    {
+      "bitstring": 23,
+      "params": [
+        7.5,
+        -1.5
+      ]
+    },
+    {
+      "bitstring": 24,
+      "params": [
+        0.5,
+        -0.5
+      ]
+    },
+    {
+      "bitstring": 25,
+      "params": [
+        1.5,
+        -0.5
+      ]
+    },
+    {
+      "bitstring": 26,
+      "params": [
+        2.5,
+        -0.5
+      ]
+    },
+    {
+      "bitstring": 27,
+      "params": [
+        3.5,
+        -0.5
+      ]
+    },
+    {
+      "bitstring": 28,
+      "params": [
+        4.5,
+        -0.5
+      ]
+    },
+    {
+      "bitstring": 29,
+      "params": [
+        5.5,
+        -0.5
+      ]
+    },
+    {
+      "bitstring": 30,
+      "params": [
+        6.5,
+        -0.5
+      ]
+    },
+    {
+      "bitstring": 31,
+      "params": [
+        7.5,
+        -0.5
+      ]
+    },
+    {
+      "bitstring": 32,
+      "params": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "bitstring": 33,
+      "params": [
+        1.5,
+        0.5
+      ]
+    },
+    {
+      "bitstring": 34,
+      "params": [
+        2.5,
+        0.5
+      ]
+    },
+    {
+      "bitstring": 35,
+      "params": [
+        3.5,
+        0.5
+      ]
+    },
+    {
+      "bitstring": 36,
+      "params": [
+        4.5,
+        0.5
+      ]
+    },
+    {
+      "bitstring": 37,
+      "params": [
+        5.5,
+        0.5
+      ]
+    },
+    {
+      "bitstring": 38,
+      "params": [
+        6.5,
+        0.5
+      ]
+    },
+    {
+      "bitstring": 39,
+      "params": [
+        7.5,
+        0.5
+      ]
+    },
+    {
+      "bitstring": 40,
+      "params": [
+        0.5,
+        1.5
+      ]
+    },
+    {
+      "bitstring": 41,
+      "params": [
+        1.5,
+        1.5
+      ]
+    },
+    {
+      "bitstring": 42,
+      "params": [
+        2.5,
+        1.5
+      ]
+    },
+    {
+      "bitstring": 43,
+      "params": [
+        3.5,
+        1.5
+      ]
+    },
+    {
+      "bitstring": 44,
+      "params": [
+        4.5,
+        1.5
+      ]
+    },
+    {
+      "bitstring": 45,
+      "params": [
+        5.5,
+        1.5
+      ]
+    },
+    {
+      "bitstring": 46,
+      "params": [
+        6.5,
+        1.5
+      ]
+    },
+    {
+      "bitstring": 47,
+      "params": [
+        7.5,
+        1.5
+      ]
+    },
+    {
+      "bitstring": 48,
+      "params": [
+        0.5,
+        2.5
+      ]
+    },
+    {
+      "bitstring": 49,
+      "params": [
+        1.5,
+        2.5
+      ]
+    },
+    {
+      "bitstring": 50,
+      "params": [
+        2.5,
+        2.5
+      ]
+    },
+    {
+      "bitstring": 51,
+      "params": [
+        3.5,
+        2.5
+      ]
+    },
+    {
+      "bitstring": 52,
+      "params": [
+        4.5,
+        2.5
+      ]
+    },
+    {
+      "bitstring": 53,
+      "params": [
+        5.5,
+        2.5
+      ]
+    },
+    {
+      "bitstring": 54,
+      "params": [
+        6.5,
+        2.5
+      ]
+    },
+    {
+      "bitstring": 55,
+      "params": [
+        7.5,
+        2.5
+      ]
+    },
+    {
+      "bitstring": 56,
+      "params": [
+        0.5,
+        3.5
+      ]
+    },
+    {
+      "bitstring": 57,
+      "params": [
+        1.5,
+        3.5
+      ]
+    },
+    {
+      "bitstring": 58,
+      "params": [
+        2.5,
+        3.5
+      ]
+    },
+    {
+      "bitstring": 59,
+      "params": [
+        3.5,
+        3.5
+      ]
+    },
+    {
+      "bitstring": 60,
+      "params": [
+        4.5,
+        3.5
+      ]
+    },
+    {
+      "bitstring": 61,
+      "params": [
+        5.5,
+        3.5
+      ]
+    },
+    {
+      "bitstring": 62,
+      "params": [
+        6.5,
+        3.5
+      ]
+    },
+    {
+      "bitstring": 63,
+      "params": [
+        7.5,
+        3.5
+      ]
+    }
+  ],
+  "gray_code": [
+    {
+      "bitstring": 0,
+      "params": [
+        1.0,
+        -3.0
+      ]
+    },
+    {
+      "bitstring": 1,
+      "params": [
+        2.0,
+        -3.0
+      ]
+    },
+    {
+      "bitstring": 2,
+      "params": [
+        4.0,
+        -3.0
+      ]
+    },
+    {
+      "bitstring": 3,
+      "params": [
+        3.0,
+        -3.0
+      ]
+    },
+    {
+      "bitstring": 4,
+      "params": [
+        8.0,
+        -3.0
+      ]
+    },
+    {
+      "bitstring": 5,
+      "params": [
+        7.0,
+        -3.0
+      ]
+    },
+    {
+      "bitstring": 6,
+      "params": [
+        5.0,
+        -3.0
+      ]
+    },
+    {
+      "bitstring": 7,
+      "params": [
+        6.0,
+        -3.0
+      ]
+    },
+    {
+      "bitstring": 8,
+      "params": [
+        1.0,
+        -2.0
+      ]
+    },
+    {
+      "bitstring": 9,
+      "params": [
+        2.0,
+        -2.0
+      ]
+    },
+    {
+      "bitstring": 10,
+      "params": [
+        4.0,
+        -2.0
+      ]
+    },
+    {
+      "bitstring": 11,
+      "params": [
+        3.0,
+        -2.0
+      ]
+    },
+    {
+      "bitstring": 12,
+      "params": [
+        8.0,
+        -2.0
+      ]
+    },
+    {
+      "bitstring": 13,
+      "params": [
+        7.0,
+        -2.0
+      ]
+    },
+    {
+      "bitstring": 14,
+      "params": [
+        5.0,
+        -2.0
+      ]
+    },
+    {
+      "bitstring": 15,
+      "params": [
+        6.0,
+        -2.0
+      ]
+    },
+    {
+      "bitstring": 16,
+      "params": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "bitstring": 17,
+      "params": [
+        2.0,
+        0.0
+      ]
+    },
+    {
+      "bitstring": 18,
+      "params": [
+        4.0,
+        0.0
+      ]
+    },
+    {
+      "bitstring": 19,
+      "params": [
+        3.0,
+        0.0
+      ]
+    },
+    {
+      "bitstring": 20,
+      "params": [
+        8.0,
+        0.0
+      ]
+    },
+    {
+      "bitstring": 21,
+      "params": [
+        7.0,
+        0.0
+      ]
+    },
+    {
+      "bitstring": 22,
+      "params": [
+        5.0,
+        0.0
+      ]
+    },
+    {
+      "bitstring": 23,
+      "params": [
+        6.0,
+        0.0
+      ]
+    },
+    {
+      "bitstring": 24,
+      "params": [
+        1.0,
+        -1.0
+      ]
+    },
+    {
+      "bitstring": 25,
+      "params": [
+        2.0,
+        -1.0
+      ]
+    },
+    {
+      "bitstring": 26,
+      "params": [
+        4.0,
+        -1.0
+      ]
+    },
+    {
+      "bitstring": 27,
+      "params": [
+        3.0,
+        -1.0
+      ]
+    },
+    {
+      "bitstring": 28,
+      "params": [
+        8.0,
+        -1.0
+      ]
+    },
+    {
+      "bitstring": 29,
+      "params": [
+        7.0,
+        -1.0
+      ]
+    },
+    {
+      "bitstring": 30,
+      "params": [
+        5.0,
+        -1.0
+      ]
+    },
+    {
+      "bitstring": 31,
+      "params": [
+        6.0,
+        -1.0
+      ]
+    },
+    {
+      "bitstring": 32,
+      "params": [
+        1.0,
+        4.0
+      ]
+    },
+    {
+      "bitstring": 33,
+      "params": [
+        2.0,
+        4.0
+      ]
+    },
+    {
+      "bitstring": 34,
+      "params": [
+        4.0,
+        4.0
+      ]
+    },
+    {
+      "bitstring": 35,
+      "params": [
+        3.0,
+        4.0
+      ]
+    },
+    {
+      "bitstring": 36,
+      "params": [
+        8.0,
+        4.0
+      ]
+    },
+    {
+      "bitstring": 37,
+      "params": [
+        7.0,
+        4.0
+      ]
+    },
+    {
+      "bitstring": 38,
+      "params": [
+        5.0,
+        4.0
+      ]
+    },
+    {
+      "bitstring": 39,
+      "params": [
+        6.0,
+        4.0
+      ]
+    },
+    {
+      "bitstring": 40,
+      "params": [
+        1.0,
+        3.0
+      ]
+    },
+    {
+      "bitstring": 41,
+      "params": [
+        2.0,
+        3.0
+      ]
+    },
+    {
+      "bitstring": 42,
+      "params": [
+        4.0,
+        3.0
+      ]
+    },
+    {
+      "bitstring": 43,
+      "params": [
+        3.0,
+        3.0
+      ]
+    },
+    {
+      "bitstring": 44,
+      "params": [
+        8.0,
+        3.0
+      ]
+    },
+    {
+      "bitstring": 45,
+      "params": [
+        7.0,
+        3.0
+      ]
+    },
+    {
+      "bitstring": 46,
+      "params": [
+        5.0,
+        3.0
+      ]
+    },
+    {
+      "bitstring": 47,
+      "params": [
+        6.0,
+        3.0
+      ]
+    },
+    {
+      "bitstring": 48,
+      "params": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "bitstring": 49,
+      "params": [
+        2.0,
+        1.0
+      ]
+    },
+    {
+      "bitstring": 50,
+      "params": [
+        4.0,
+        1.0
+      ]
+    },
+    {
+      "bitstring": 51,
+      "params": [
+        3.0,
+        1.0
+      ]
+    },
+    {
+      "bitstring": 52,
+      "params": [
+        8.0,
+        1.0
+      ]
+    },
+    {
+      "bitstring": 53,
+      "params": [
+        7.0,
+        1.0
+      ]
+    },
+    {
+      "bitstring": 54,
+      "params": [
+        5.0,
+        1.0
+      ]
+    },
+    {
+      "bitstring": 55,
+      "params": [
+        6.0,
+        1.0
+      ]
+    },
+    {
+      "bitstring": 56,
+      "params": [
+        1.0,
+        2.0
+      ]
+    },
+    {
+      "bitstring": 57,
+      "params": [
+        2.0,
+        2.0
+      ]
+    },
+    {
+      "bitstring": 58,
+      "params": [
+        4.0,
+        2.0
+      ]
+    },
+    {
+      "bitstring": 59,
+      "params": [
+        3.0,
+        2.0
+      ]
+    },
+    {
+      "bitstring": 60,
+      "params": [
+        8.0,
+        2.0
+      ]
+    },
+    {
+      "bitstring": 61,
+      "params": [
+        7.0,
+        2.0
+      ]
+    },
+    {
+      "bitstring": 62,
+      "params": [
+        5.0,
+        2.0
+      ]
+    },
+    {
+      "bitstring": 63,
+      "params": [
+        6.0,
+        2.0
+      ]
+    }
+  ]
+}
